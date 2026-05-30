@@ -113,19 +113,3 @@ Ready to see approval workflows in action? [Request a demo](https://omnithium.ai
 - [How Omnithium Enforces Approval Workflows](https://omnithium.ai/blog/ai-agent-governance-enterprise-guide.html)
 
 Explore Omnithium's [approval workflows](https://omnithium.ai) and see how runtime governance turns policy into enforcement. Start your [free trial](https://omnithium.ai/pricing) today.
-
----
-
-*Originally published on the [Omnithium Blog](https://omnithium.ai/blog/human-approval-last-reversible-moment-ai-agents).*
-
-📚 Explore more articles on the [Omnithium Blog](https://omnithium.ai/blog)
-
-🚀 [Get started with Omnithium](https://omnithium.ai/signup) | [Explore the platform](https://omnithium.ai/platform/) | [Book a demo](https://omnithium.ai/demo/) | [Resources](https://omnithium.ai/resources)
-
----
-
-**[Omnithium](https://omnithium.ai)** -- the AI agent platform for enterprises.
-
-📚 [Explore the Omnithium Blog](https://omnithium.ai/blog) for more insights.
-
-🚀 [Get started](https://omnithium.ai/signup) | [Explore the platform](https://omnithium.ai/platform/) | [Book a demo](https://omnithium.ai/demo/) | [Resources](https://omnithium.ai/resources)
